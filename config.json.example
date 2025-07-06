@@ -1,0 +1,5 @@
+{
+  "api_key": "在此处填入你的火山方舟API Key",
+  "model_id": "在此处填入你的模型Endpoint ID",
+  "base_url": "https://ark.cn-beijing.volces.com/api/v3"
+} 

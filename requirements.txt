@@ -1,0 +1,2 @@
+# 豆包 API 的 Python SDK，包含 Ark 相关依赖
+volcengine-python-sdk[ark] 
